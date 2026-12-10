@@ -511,7 +511,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Mono-Test-Pcb.kicad_pro",
+    "filename": "Tri-Pcb.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -667,8 +667,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Mono-Test-Pcb.kicad_sch",
-        "name": "Mono-Test-Pcb",
+        "filename": "Tri-Pcb.kicad_sch",
+        "name": "Tri-Pcb",
         "uuid": "29eed3e5-eefe-4d01-9476-bb175fa8ce64"
       }
     ],
@@ -678,7 +678,7 @@
   "sheets": [
     [
       "29eed3e5-eefe-4d01-9476-bb175fa8ce64",
-      "Mono-Test-Pcb"
+      "Tri-Pcb"
     ]
   ],
   "text_variables": {},

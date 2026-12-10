@@ -1670,8 +1670,8 @@
 		(uuid "fff7077b-c1b1-41f7-b32d-f9b1ed7125c7")
 	)
 	(no_connect
-		(at 101.6 57.15)
-		(uuid "3b96f4aa-5156-4f91-905e-ee0a0392980f")
+		(at 101.6 54.61)
+		(uuid "339365f4-4c79-4542-90e8-b360eab5123a")
 	)
 	(no_connect
 		(at 53.34 102.87)
@@ -1680,10 +1680,6 @@
 	(no_connect
 		(at 96.52 62.23)
 		(uuid "3ff5d751-a1d1-4cf0-8397-cb32d9560147")
-	)
-	(no_connect
-		(at 50.8 58.42)
-		(uuid "545ef9ca-5847-4b17-8a37-0d11050680fe")
 	)
 	(no_connect
 		(at 45.72 63.5)
@@ -1702,8 +1698,12 @@
 		(uuid "9e7619d8-4278-459c-9bd9-78c7d6a52993")
 	)
 	(no_connect
-		(at 53.34 107.95)
-		(uuid "b3c08814-27ca-4b2c-8911-168b1eab819f")
+		(at 53.34 105.41)
+		(uuid "df3b6471-2b53-40b3-8566-d0ee864f3f43")
+	)
+	(no_connect
+		(at 50.8 55.88)
+		(uuid "e4e1c794-1acd-43fa-83b4-4a62111d43fa")
 	)
 	(wire
 		(pts
@@ -1747,6 +1747,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 57.15) (xy 101.6 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bfdb06e-056c-405e-b028-ed7fe020f975")
+	)
+	(wire
+		(pts
 			(xy 120.65 52.07) (xy 106.68 52.07)
 		)
 		(stroke
@@ -1784,6 +1794,16 @@
 			(type default)
 		)
 		(uuid "17e7da75-bb03-4854-a2c5-e9d71b055d68")
+	)
+	(wire
+		(pts
+			(xy 106.68 52.07) (xy 106.68 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ff99d75-401f-4cf6-a7bf-9e7a47bee268")
 	)
 	(wire
 		(pts
@@ -1927,6 +1947,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 58.42) (xy 54.61 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "541dc950-1d68-4c73-91df-57b319ec9fc0")
+	)
+	(wire
+		(pts
 			(xy 109.22 119.38) (xy 109.22 125.73)
 		)
 		(stroke
@@ -1934,16 +1964,6 @@
 			(type default)
 		)
 		(uuid "5c9cb98e-874f-43ec-b993-89e4272b1987")
-	)
-	(wire
-		(pts
-			(xy 55.88 105.41) (xy 53.34 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "606c676a-ed0a-4489-978b-4da1c0100278")
 	)
 	(wire
 		(pts
@@ -1967,16 +1987,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 55.88) (xy 50.8 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "650fd97c-8de0-420f-9be3-481bf8e490ee")
-	)
-	(wire
-		(pts
 			(xy 50.8 45.72) (xy 40.64 45.72)
 		)
 		(stroke
@@ -1997,7 +2007,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 52.07) (xy 54.61 55.88)
+			(xy 54.61 52.07) (xy 54.61 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2127,16 +2137,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 52.07) (xy 106.68 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96479059-66b6-4402-9bfb-d6d768e69790")
-	)
-	(wire
-		(pts
 			(xy 31.75 86.36) (xy 33.02 86.36)
 		)
 		(stroke
@@ -2144,16 +2144,6 @@
 			(type default)
 		)
 		(uuid "9a5f198a-0ba1-426f-967e-2b946148dfc8")
-	)
-	(wire
-		(pts
-			(xy 106.68 54.61) (xy 101.6 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b067064-d352-4b75-bb46-68bb59cd7e5a")
 	)
 	(wire
 		(pts
@@ -2194,6 +2184,16 @@
 			(type default)
 		)
 		(uuid "a4fc01ff-a178-40e2-a094-0c5fa7711e93")
+	)
+	(wire
+		(pts
+			(xy 53.34 107.95) (xy 55.88 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8848151-146c-463c-8b5e-59e641462906")
 	)
 	(wire
 		(pts
@@ -2257,7 +2257,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 102.87) (xy 55.88 105.41)
+			(xy 55.88 102.87) (xy 55.88 107.95)
 		)
 		(stroke
 			(width 0)
@@ -2609,7 +2609,7 @@
 			(uuid "362ba561-d0ea-4e85-b50e-b07b1ef31855")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "C2")
 					(unit 1)
@@ -2687,7 +2687,7 @@
 			(uuid "ea4361b7-162f-454b-9717-d1d2cf2ce3b8")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "#PWR08")
 					(unit 1)
@@ -2769,7 +2769,7 @@
 			(uuid "5a9c48b0-4af5-4443-8dfe-3574e408d1cc")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "R6")
 					(unit 1)
@@ -2848,7 +2848,7 @@
 			(uuid "ac807f85-68f2-4173-a522-031f9ae11b4f")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "#PWR06")
 					(unit 1)
@@ -2927,7 +2927,7 @@
 			(uuid "5efdf35e-6ce9-404d-bce5-3d881a4bd5e6")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "#PWR05")
 					(unit 1)
@@ -3017,7 +3017,7 @@
 			(uuid "5298d42c-f87e-4a0b-b854-ba2fc81c7e0c")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "J5")
 					(unit 1)
@@ -3095,7 +3095,7 @@
 			(uuid "ff93fb60-a5aa-462a-acc2-e009308fb335")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "#PWR01")
 					(unit 1)
@@ -3181,7 +3181,7 @@
 			(uuid "1face58e-d2e3-42bc-9434-d681d394de11")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "OUT1")
 					(unit 1)
@@ -3259,7 +3259,7 @@
 			(uuid "05cd064d-bd38-4704-b180-fb6b28404bfd")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "#PWR07")
 					(unit 1)
@@ -3349,7 +3349,7 @@
 			(uuid "5ac3a8c6-31d6-4e7b-8cc6-d56084005d83")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "J4")
 					(unit 1)
@@ -3427,7 +3427,7 @@
 			(uuid "fda057d1-90da-41fc-b159-6b3d29af8ebf")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "#PWR03")
 					(unit 1)
@@ -3513,7 +3513,7 @@
 			(uuid "8ddf5cc1-601d-46b2-8f35-b3742732e52a")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "OUT2")
 					(unit 1)
@@ -3603,7 +3603,7 @@
 			(uuid "fab59fb6-2c5b-4d35-b585-e86e20916754")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "J6")
 					(unit 1)
@@ -3685,7 +3685,7 @@
 			(uuid "d0c64e2d-f248-4f3c-882e-66c5330c9c65")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "R3")
 					(unit 1)
@@ -3763,7 +3763,7 @@
 			(uuid "83aceb1f-7a1c-41dc-a028-bcbfc5bfbd0c")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "#PWR04")
 					(unit 1)
@@ -3927,7 +3927,7 @@
 			(uuid "a2c18297-cacf-4332-8b81-74eff7082859")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "U1")
 					(unit 1)
@@ -4009,7 +4009,7 @@
 			(uuid "70f5fe98-b2cb-43ad-be42-f9999d6baee0")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "R1")
 					(unit 1)
@@ -4091,7 +4091,7 @@
 			(uuid "7bd4df61-1a6b-48f2-9a6f-0992991b734f")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "R2")
 					(unit 1)
@@ -4169,7 +4169,7 @@
 			(uuid "ae9e9bdf-4179-42b8-bf82-60163c6433fc")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "#PWR09")
 					(unit 1)
@@ -4247,7 +4247,7 @@
 			(uuid "c3041041-6bf2-4326-aa90-28f4daf57629")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "#PWR011")
 					(unit 1)
@@ -4333,7 +4333,7 @@
 			(uuid "f66abdc7-b1f6-4145-af57-711c4bbea8b6")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "OUT3")
 					(unit 1)
@@ -4415,7 +4415,7 @@
 			(uuid "fa7db3f1-ece7-48c8-8722-bd1af5533602")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "R5")
 					(unit 1)
@@ -4497,7 +4497,7 @@
 			(uuid "7979cbd9-7528-4fd2-962d-261b74ce2167")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "C3")
 					(unit 1)
@@ -4579,7 +4579,7 @@
 			(uuid "e4e28f4c-c2b8-4ba6-a113-e85d28471c1e")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "C1")
 					(unit 1)
@@ -4661,7 +4661,7 @@
 			(uuid "f94a95c9-ca19-460f-a901-a16aefb6487d")
 		)
 		(instances
-			(project "Mono-Test-Pcb"
+			(project "Tri-Pcb"
 				(path "/29eed3e5-eefe-4d01-9476-bb175fa8ce64"
 					(reference "R4")
 					(unit 1)
